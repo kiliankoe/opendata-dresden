@@ -1641,7 +1641,7 @@
     {
       "id": "09149CF4-30AD-453F-A66A-C684A39F0729",
       "title": "Fahrzeugbestand nach Umweltplaketten",
-      "updated": "30.03.2026",
+      "updated": "30.11.2026",
       "source": "Kraftfahrt-Bundesamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -1678,14 +1678,6 @@
         {
           "format": "Tabelle",
           "url": "https://opendata.dresden.de/aswdb/asw.dll/?aw=Transport%20und%20Verkehr/Fahrzeuge_Plakette_2008FF_TAB"
-        },
-        {
-          "format": "CSV",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_2008ff_umweltplaketten_ab_stadtbezirken/content.csv"
-        },
-        {
-          "format": "JSON",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_2008ff_umweltplaketten_ab_stadtbezirken/content.json"
         },
         {
           "format": "Liniendiagramm",
@@ -1778,7 +1770,7 @@
     {
       "id": "09418385-6903-45CB-8866-4979D3671799",
       "title": "Kinder \u0026 Jugend",
-      "updated": "25.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -3678,7 +3670,7 @@
     {
       "id": "10A17AFE-F387-4458-A60F-A04B5448AC5D",
       "title": "Sozialpsychiatrischer Dienst",
-      "updated": "17.03.2026",
+      "updated": "23.11.2026",
       "source": "Amt für Gesundheit und Prävention",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -4016,7 +4008,7 @@
     {
       "id": "12AF3111-B61A-442A-AF4B-04AC1E0FDD1D",
       "title": "Radverkehr - Dauerzählstellen - alle Zählwerte (veröffentlicht)",
-      "updated": "25.11.2026",
+      "updated": "29.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -4813,7 +4805,7 @@
     {
       "id": "1848D76E-7D3A-4296-845F-E469C4CBDFD4",
       "title": "Suchtberatung",
-      "updated": "05.02.2026",
+      "updated": "25.11.2026",
       "source": "Amt für Gesundheit und Prävention",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -6897,7 +6889,7 @@
     {
       "id": "23888346-9601-4BC8-8DD3-2DDA80F082F7",
       "title": "Allgemeines",
-      "updated": "26.11.2026",
+      "updated": "29.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -7318,7 +7310,7 @@
     {
       "id": "26A2FBB3-F51B-419D-9F81-AC7FD854CEFF",
       "title": "im Abwassersystem",
-      "updated": "23.04.2026",
+      "updated": "29.10.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -8694,7 +8686,7 @@
     {
       "id": "2CA82454-EE40-40A0-BC56-5D94654EB040",
       "title": "Grundwasserisohypsen - aktuell",
-      "updated": "26.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -13219,7 +13211,7 @@
     {
       "id": "4264C9C4-0A22-4BCC-8F25-712E9EBF2FD4",
       "title": "Bauvorhaben",
-      "updated": "24.11.2026",
+      "updated": "26.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -15944,7 +15936,7 @@
     {
       "id": "509E0F7B-4F73-4386-8159-5FE94DAA79E4",
       "title": "Grundwasserflurabstände - aktuell",
-      "updated": "26.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -19692,7 +19684,7 @@
     {
       "id": "61B6242E-E628-4AD1-BC14-3B35B5E2BC5A",
       "title": "Kindertagesbetreuung",
-      "updated": "25.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Kindertagesbetreuung",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -20307,7 +20299,7 @@
     {
       "id": "64F34065-6930-4EC7-804D-0D0991B1FBAA",
       "title": "Fahrzeugbestand nach Fahrzeugart",
-      "updated": "30.03.2026",
+      "updated": "30.11.2026",
       "source": "Kraftfahrt-Bundesamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -20355,16 +20347,8 @@
           "url": "https://opendata.dresden.de/aswdb/asw.dll/?aw=Transport%20und%20Verkehr/Fahrzeuge_1999FF_DIALINIE"
         },
         {
-          "format": "CSV",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_1999ff_ab_stadtbezirken/content.csv"
-        },
-        {
           "format": "Tabelle",
           "url": "https://opendata.dresden.de/aswdb/asw.dll/?aw=Transport%20und%20Verkehr/Fahrzeuge_1999FF_TAB"
-        },
-        {
-          "format": "JSON",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_1999ff_ab_stadtbezirken/content.json"
         }
       ]
     },
@@ -21990,7 +21974,7 @@
     {
       "id": "6C76F978-B9A8-4D6E-A19C-E5695072926F",
       "title": "Winterdienst - Konzept Radbahnen - Winterdiensttouren (veröffentlicht)",
-      "updated": "06.10.2026",
+      "updated": "26.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -27592,7 +27576,7 @@
     {
       "id": "889D3712-8F39-4DCF-83BA-5B631C7CD4BD",
       "title": "Behörden - Stadt",
-      "updated": "25.11.2026",
+      "updated": "28.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -28009,7 +27993,7 @@
     {
       "id": "8A6FB9D7-A14C-4DD7-9829-1C11EFF3D300",
       "title": "Infoportal Barrierefreiheit - Bank \u0026 Post",
-      "updated": "21.10.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -29908,7 +29892,7 @@
     {
       "id": "9610CD5F-A44B-4E3F-A977-51AEA13F4C05",
       "title": "III Maßnahmen",
-      "updated": "12.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -29977,7 +29961,7 @@
     {
       "id": "96129E05-31FD-41C1-8C1A-0AD1C851ACE1",
       "title": "aktuelle Verkehrseinschränkungen",
-      "updated": "25.11.2026",
+      "updated": "27.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -31115,7 +31099,7 @@
     {
       "id": "9A87FDD7-D557-4D25-880F-21441A892C67",
       "title": "Fahrzeugbestand nach Fahrzeugart (PKW und Nutzfahrzeuge)",
-      "updated": "09.10.2026",
+      "updated": "30.11.2026",
       "source": "Kraftfahrt-Bundesamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -31140,14 +31124,6 @@
         {
           "format": "Information",
           "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_md1_2016ff_ab_stadtteile_zusammengefasst_fahrzeugart_pkw_privat_und_gewerblich_und_nutzfahrzeuge.html"
-        },
-        {
-          "format": "JSON",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_md1_2016ff_ab_stadtteile_zusammengefasst_fahrzeugart_pkw_privat_und_gewerblich_und_nutzfahrzeuge/content.json"
-        },
-        {
-          "format": "CSV",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_md1_2016ff_ab_stadtteile_zusammengefasst_fahrzeugart_pkw_privat_und_gewerblich_und_nutzfahrzeuge/content.csv"
         },
         {
           "format": "Tabelle",
@@ -31828,7 +31804,7 @@
     {
       "id": "9DB0C020-3767-4B5E-8510-DEFAB0684D9E",
       "title": "Infoportal Barrierefreiheit - Bildung: Kinderbetreuung, Schulen, Berufsschulen",
-      "updated": "26.11.2026",
+      "updated": "29.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -33275,7 +33251,7 @@
     {
       "id": "A5D701F2-0A58-43C8-A2CF-5C7A70C3FAAD",
       "title": "Radverkehr - Dauerzählstellen - aktuelle Zählwerte (veröffentlicht)",
-      "updated": "25.11.2026",
+      "updated": "29.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -33818,7 +33794,7 @@
     {
       "id": "A8F20352-EA00-4A6E-AC40-83BD61792C8D",
       "title": "Maßnahmen des Radverkehrskonzeptes 2017",
-      "updated": "12.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -38136,7 +38112,7 @@
     {
       "id": "BDBE8497-7DC7-4E2F-A7CC-15E0B329CB89",
       "title": "zukünftige Verkehrseinschränkungen",
-      "updated": "25.11.2026",
+      "updated": "27.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -40370,7 +40346,7 @@
     {
       "id": "C9DC70DC-E35B-4085-A843-770C2ABDCEE0",
       "title": "Fahrzeugbestand (PKW und Nutzfahrzeuge) nach Kraftstoff-/Energiequelle",
-      "updated": "25.11.2026",
+      "updated": "30.11.2026",
       "source": "Kraftfahrt-Bundesamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -40393,20 +40369,12 @@
       ],
       "resources": [
         {
-          "format": "CSV",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_2016ff_kraftfahrzeuge_nach_kraftstoff-energiequelle_ab_stb/content.csv"
-        },
-        {
           "format": "Liniendiagramm",
           "url": "https://opendata.dresden.de/aswdb/asw.dll/?aw=Transport%20und%20Verkehr/Fahrzeuge_KREN_2016FF_DIALINIE"
         },
         {
           "format": "Tabelle",
           "url": "https://opendata.dresden.de/aswdb/asw.dll/?aw=Transport%20und%20Verkehr/Fahrzeuge_KREN_2016FF_TAB"
-        },
-        {
-          "format": "JSON",
-          "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-fahrzeugbestand_2016ff_kraftfahrzeuge_nach_kraftstoff-energiequelle_ab_stb/content.json"
         },
         {
           "format": "Information",
@@ -42672,7 +42640,7 @@
     {
       "id": "D5E2F3E1-B035-494D-A399-B1C130796217",
       "title": "Infoportal Barrierefreiheit",
-      "updated": "26.11.2026",
+      "updated": "29.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -42714,7 +42682,7 @@
     {
       "id": "D61942D8-B2D7-47D7-A46D-FD6204773D73",
       "title": "an der Weißeritz und dem Lockwitzbach",
-      "updated": "24.08.2023",
+      "updated": "30.10.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -42724,7 +42692,7 @@
         "Dresden"
       ],
       "years": [
-        "2023"
+        "2026"
       ],
       "layerId": "L986",
       "resources": [
@@ -43068,7 +43036,7 @@
     {
       "id": "D83B8F4E-F7CF-4F2D-97FD-DE8441D0ADCB",
       "title": "Gesundheitseinrichtungen",
-      "updated": "02.11.2026",
+      "updated": "25.11.2026",
       "source": "Amt für Gesundheit und Prävention",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -46255,7 +46223,7 @@
     {
       "id": "E86A163A-640E-4F9C-811A-F426A69D62D2",
       "title": "Kindertagesstätten",
-      "updated": "25.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Kindertagesbetreuung",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -47063,7 +47031,7 @@
     {
       "id": "EBE6AF88-AB27-4E97-BA08-4CF21A27CAAE",
       "title": "im Grundwasser",
-      "updated": "26.04.2024",
+      "updated": "10.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -47073,7 +47041,7 @@
         "Dresden"
       ],
       "years": [
-        "2024"
+        "2026"
       ],
       "layerId": "L988",
       "resources": [
@@ -48292,7 +48260,7 @@
     {
       "id": "F2420CBB-6DA0-4450-AD0E-B9DEE84FC691",
       "title": "Infoportal Barrierefreiheit - Soziale Einrichtungen",
-      "updated": "24.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -50770,7 +50738,7 @@
     {
       "id": "FF390D67-9935-4B73-9C92-AEC2A60B8E4B",
       "title": "Infoportal Barrierefreiheit - Essen \u0026 Trinken",
-      "updated": "24.11.2026",
+      "updated": "27.11.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [

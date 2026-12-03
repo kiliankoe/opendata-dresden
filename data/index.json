@@ -1770,7 +1770,7 @@
     {
       "id": "09418385-6903-45CB-8866-4979D3671799",
       "title": "Kinder \u0026 Jugend",
-      "updated": "27.11.2026",
+      "updated": "30.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -4008,7 +4008,7 @@
     {
       "id": "12AF3111-B61A-442A-AF4B-04AC1E0FDD1D",
       "title": "Radverkehr - Dauerzählstellen - alle Zählwerte (veröffentlicht)",
-      "updated": "30.11.2026",
+      "updated": "01.12.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -4176,7 +4176,7 @@
     {
       "id": "144D632E-9D0D-415A-A845-1325A2BBA426",
       "title": "Oberflächengewässer",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -7124,7 +7124,7 @@
     {
       "id": "24F032D9-7A5A-49EA-9A2F-BBB1C8AAA8CE",
       "title": "Regenrückhalteanlagen, Punkt",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -8702,7 +8702,7 @@
     {
       "id": "2CA82454-EE40-40A0-BC56-5D94654EB040",
       "title": "Grundwasserisohypsen - aktuell",
-      "updated": "30.11.2026",
+      "updated": "01.12.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -9755,7 +9755,7 @@
     {
       "id": "32C887CB-EB0F-4FBE-B931-14E22BB2524B",
       "title": "Einleitstellen Regenrückhaltebecken",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -10937,7 +10937,7 @@
     {
       "id": "38D482CB-DFF9-4015-8A57-D872B6AE1BA2",
       "title": "Flutrinnen, schematische Darstellung",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -13182,7 +13182,7 @@
     {
       "id": "4264C9C4-0A22-4BCC-8F25-712E9EBF2FD4",
       "title": "Bauvorhaben",
-      "updated": "26.11.2026",
+      "updated": "30.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -15907,7 +15907,7 @@
     {
       "id": "509E0F7B-4F73-4386-8159-5FE94DAA79E4",
       "title": "Grundwasserflurabstände - aktuell",
-      "updated": "30.11.2026",
+      "updated": "01.12.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -17548,7 +17548,7 @@
     {
       "id": "58D32A59-6457-43DB-AE49-FA6BD336EEE0",
       "title": "stehende Gewässer",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -17715,7 +17715,7 @@
     {
       "id": "597CAC58-357C-4010-9E5F-62C0009E61B3",
       "title": "an der Elbe",
-      "updated": "29.10.2026",
+      "updated": "30.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -18141,7 +18141,8 @@
     {
       "id": "5B88F8CE-B3F5-4C7C-B13F-48D3DACA6D8E",
       "title": "Verarbeitendes Gewerbe (Wirtschaftszweige) - Betriebe mit min. 50 Beschäftigten - Entgelte, Umsätze (vorläufige Monatswerte)",
-      "updated": "07.09.2026",
+      "updated": "02.12.2026",
+      "changed": "03.12.2026",
       "source": "Statistisches Landesamt Sachsen",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -19659,7 +19660,7 @@
     {
       "id": "61B6242E-E628-4AD1-BC14-3B35B5E2BC5A",
       "title": "Kindertagesbetreuung",
-      "updated": "27.11.2026",
+      "updated": "30.11.2026",
       "source": "Amt für Kindertagesbetreuung",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -20403,7 +20404,7 @@
     {
       "id": "65E8470E-3325-4ADF-906C-153E406614BE",
       "title": "Eigentum Landeshauptstadt Dresden (Flurstücke)",
-      "updated": "11.11.2026",
+      "updated": "16.11.2026",
       "source": "Amt für Geodaten und Kataster",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -23497,7 +23498,8 @@
     {
       "id": "7515DEB5-A06F-4A3F-B49B-91F9E750679A",
       "title": "Verarbeitendes Gewerbe (Hauptgruppen) - Betriebe mit min. 50 Beschäftigten - Entgelte, Umsätze (vorläufige Monatswerte)",
-      "updated": "07.09.2026",
+      "updated": "02.12.2026",
+      "changed": "03.12.2026",
       "source": "Statistisches Landesamt Sachsen",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -28787,7 +28789,7 @@
     {
       "id": "9069552B-3CBD-47D0-A661-BF4BD1DFCAD7",
       "title": "sonstige Wasserflächen",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -29937,7 +29939,7 @@
     {
       "id": "96129E05-31FD-41C1-8C1A-0AD1C851ACE1",
       "title": "aktuelle Verkehrseinschränkungen",
-      "updated": "27.11.2026",
+      "updated": "30.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -32178,7 +32180,7 @@
     {
       "id": "A06C0C4B-3C27-4DC5-AEA1-488AEA5B4069",
       "title": "Anlagen zur Hochwasserrückhaltung an Gewässern zweiter Ordnung",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -33227,7 +33229,7 @@
     {
       "id": "A5D701F2-0A58-43C8-A2CF-5C7A70C3FAAD",
       "title": "Radverkehr - Dauerzählstellen - aktuelle Zählwerte (veröffentlicht)",
-      "updated": "30.11.2026",
+      "updated": "01.12.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -33272,7 +33274,7 @@
     {
       "id": "A622E5A6-C9A7-4988-9D8F-4C7C7EACBCF2",
       "title": "Radroute 4",
-      "updated": "02.02.2023",
+      "updated": "01.12.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -33282,7 +33284,7 @@
         "Sachsen"
       ],
       "years": [
-        "2023"
+        "2026"
       ],
       "layerId": "L1826",
       "resources": [
@@ -34761,7 +34763,8 @@
     {
       "id": "ACAE0322-9332-4762-ADB8-48CB034211B8",
       "title": "Verarbeitendes Gewerbe (Wirtschaftszweige) - Betriebe mit min. 50 Beschäftigten - Auftragseingänge",
-      "updated": "02.09.2026",
+      "updated": "02.12.2026",
+      "changed": "03.12.2026",
       "source": "Statistisches Landesamt Sachsen",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -36945,7 +36948,7 @@
     {
       "id": "B949AC56-F32A-47E6-B93C-FA4FDB0C2439",
       "title": "Anlagen zur Regenrückhaltung an Gewässern zweiter Ordnung",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -38088,7 +38091,7 @@
     {
       "id": "BDBE8497-7DC7-4E2F-A7CC-15E0B329CB89",
       "title": "zukünftige Verkehrseinschränkungen",
-      "updated": "27.11.2026",
+      "updated": "30.11.2026",
       "source": "Straßen- und Tiefbauamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -41015,7 +41018,7 @@
     {
       "id": "CDD5E131-16B6-4D88-8F02-9DFD378A69AE",
       "title": "Radrouten Erlebnisregion Dresden",
-      "updated": "02.02.2023",
+      "updated": "01.12.2026",
       "source": "Amt für Stadtplanung und Mobilität",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -41031,7 +41034,10 @@
         "2020",
         "2021",
         "2022",
-        "2023"
+        "2023",
+        "2024",
+        "2025",
+        "2026"
       ],
       "resources": [
         {
@@ -44896,7 +44902,7 @@
     {
       "id": "E0359F77-C21B-4A03-A4EC-C8D1688D8621",
       "title": "Einstauflächen von Hochwasserrückhalteanlagen an Gewässern zweiter Ordnung",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -46199,7 +46205,7 @@
     {
       "id": "E86A163A-640E-4F9C-811A-F426A69D62D2",
       "title": "Kindertagesstätten",
-      "updated": "27.11.2026",
+      "updated": "30.11.2026",
       "source": "Amt für Kindertagesbetreuung",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -46735,7 +46741,8 @@
     {
       "id": "EB177C61-366A-4223-927E-0BAFBA0AA608",
       "title": "Verarbeitendes Gewerbe (Hauptgruppen) - Betriebe mit min. 50 Beschäftigten - Auftragseingänge",
-      "updated": "02.09.2026",
+      "updated": "02.12.2026",
+      "changed": "03.12.2026",
       "source": "Statistisches Landesamt Sachsen",
       "license": "dl-de/by-2-0",
       "topics": [
@@ -49237,7 +49244,7 @@
     {
       "id": "F74FBAFA-43B5-4E2B-8A01-922C1E9948B9",
       "title": "Elbe",
-      "updated": "01.11.2026",
+      "updated": "29.11.2026",
       "source": "Umweltamt",
       "license": "dl-de/by-2-0",
       "topics": [

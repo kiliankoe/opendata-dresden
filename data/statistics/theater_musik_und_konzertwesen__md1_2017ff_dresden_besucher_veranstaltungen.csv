@@ -1,10 +1,10 @@
 Jahr;Quartal;Einrichtung Name;Besucher;Veranstaltungen
 2017;3. Quartal;"Dresdner Philharmonie                                                                               ";20890;15
-2017;3. Quartal;"Staatsoperette Dresden                                                                              ";14236;242
+2017;3. Quartal;"Staatsoperette Dresden                                                                              ";14236;24
 2017;4. Quartal;"Dresdner Philharmonie                                                                               ";45946;38
-2017;4. Quartal;"Staatsoperette Dresden                                                                              ";17972;353
+2017;4. Quartal;"Staatsoperette Dresden                                                                              ";17972;35
 2018;1. Quartal;"Dresdner Philharmonie                                                                               ";46017;42
-2018;1. Quartal;"Staatsoperette Dresden                                                                              ";20468;363
+2018;1. Quartal;"Staatsoperette Dresden                                                                              ";20468;36
 2018;2. Quartal;"Dresdner Philharmonie                                                                               ";45001;51
 2018;2. Quartal;"Staatsoperette Dresden                                                                              ";29196;53
 2018;3. Quartal;"Dresdner Philharmonie                                                                               ";27041;12
@@ -16,7 +16,7 @@ Jahr;Quartal;Einrichtung Name;Besucher;Veranstaltungen
 2019;2. Quartal;"Dresdner Philharmonie                                                                               ";42322;31
 2019;2. Quartal;"Staatsoperette Dresden                                                                              ";25687;48
 2019;3. Quartal;"Dresdner Philharmonie                                                                               ";10450;18
-2019;3. Quartal;"Staatsoperette Dresden                                                                              ";12408;246
+2019;3. Quartal;"Staatsoperette Dresden                                                                              ";12408;24
 2019;4. Quartal;"Dresdner Philharmonie                                                                               ";53168;47
 2019;4. Quartal;"Staatsoperette Dresden                                                                              ";30679;53
 2020;1. Quartal;"Dresdner Philharmonie                                                                               ";30239;31
@@ -83,3 +83,9 @@ Jahr;Quartal;Einrichtung Name;Besucher;Veranstaltungen
 2025;4. Quartal;"Dresdner Philharmonie                                                                               ";69058;47
 2025;4. Quartal;"Heinrich-Schütz-Konservatorium                                                                      ";38796;94
 2025;4. Quartal;"Staatsoperette Dresden                                                                              ";26000;48
+2026;1. Quartal;"Dresdner Philharmonie                                                                               ";41591;31
+2026;1. Quartal;"Heinrich-Schütz-Konservatorium                                                                      ";3857;45
+2026;1. Quartal;"Staatsoperette Dresden                                                                              ";23860;42
+2026;2. Quartal;"Dresdner Philharmonie                                                                               ";34042;32
+2026;2. Quartal;"Heinrich-Schütz-Konservatorium                                                                      ";14414;86
+2026;2. Quartal;"Staatsoperette Dresden                                                                              ";21515;45
